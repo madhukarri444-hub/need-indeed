@@ -108,14 +108,7 @@ if (statusFilter === "Fulfilled" && r.status !== "Fulfilled") return false;
   return (
     <>
       <header className="navbar">
-        <a
-  href="https://github.com/madhukarri444-hub/need-indeed"
-  target="_blank"
-  rel="noreferrer"
-  className="btn btn-outline btn-sm"
->
-  <Github size={15} /> GitHub
-</a>
+        
         <div className="navbar-inner">
           <div className="brand">
             <span className="brand-mark"><HeartPulse size={18} /></span>
