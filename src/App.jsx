@@ -259,6 +259,17 @@ if (statusFilter === "Fulfilled" && r.status !== "Fulfilled") return false;
           />
         )}
       </main>
+      <footer style={{ textAlign: "center", padding: "24px 16px", color: "var(--muted)", fontSize: "0.85rem", borderTop: "1px solid var(--border)", marginTop: 32 }}>
+  Built for free by Need Indeed •{" "}
+  <a
+    href="https://github.com/madhukarri444-hub/need-indeed"
+    target="_blank"
+    rel="noreferrer"
+    style={{ color: "var(--red)", fontWeight: 600, textDecoration: "none" }}
+  >
+    View on GitHub
+  </a>
+</footer>
 
       <AuthModal isOpen={authOpen} onClose={() => setAuthOpen(false)} />
         <button
