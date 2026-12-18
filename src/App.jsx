@@ -41,7 +41,7 @@ export default function App() {
   const [bloodFilter, setBloodFilter] = useState("");
   const [saveMsg, setSaveMsg] = useState("");
   const [statusFilter, setStatusFilter] = useState("Open");
-const [sosOpen, setSosOpen] = useState(false);
+
   useEffect(() => {
     const unsub = onAuthStateChanged(auth, (u) => {
       setUser(u);
@@ -108,7 +108,6 @@ if (statusFilter === "Fulfilled" && r.status !== "Fulfilled") return false;
   return (
     <>
       <header className="navbar">
-        
         <div className="navbar-inner">
           <div className="brand">
             <span className="brand-mark"><HeartPulse size={18} /></span>
@@ -260,46 +259,8 @@ if (statusFilter === "Fulfilled" && r.status !== "Fulfilled") return false;
           />
         )}
       </main>
-      <footer style={{ textAlign: "center", padding: "24px 16px", color: "var(--muted)", fontSize: "0.85rem", borderTop: "1px solid var(--border)", marginTop: 32 }}>
-  Built for free by Need Indeed •{" "}
-  <a
-    href="https://github.com/madhukarri444-hub/need-indeed"
-    target="_blank"
-    rel="noreferrer"
-    style={{ color: "var(--red)", fontWeight: 600, textDecoration: "none" }}
-  >
-    View on GitHub
-  </a>
-</footer>
 
       <AuthModal isOpen={authOpen} onClose={() => setAuthOpen(false)} />
-        <button
-  type="button"
-  className="btn btn-primary"
-  onClick={() => setSosOpen(true)}
-  style={{
-    position: "fixed",
-    bottom: 20,
-    right: 20,
-    zIndex: 60,
-    borderRadius: 999,
-    padding: "14px 20px",
-    boxShadow: "0 10px 25px rgba(220, 38, 38, 0.45)",
-    fontSize: "0.98rem",
-  }}
->
-  <Siren size={18} /> SOS Broadcast
-</button>
-
-<SOSBroadcastModal
-  isOpen={sosOpen}
-  onClose={() => setSosOpen(false)}
-  user={user}
-  onRequireAuth={() => {
-    setSosOpen(false);
-    setAuthOpen(true);
-  }}
-/>
     </>
   );
 }
