@@ -41,6 +41,7 @@ export default function App() {
   const [bloodFilter, setBloodFilter] = useState("");
   const [saveMsg, setSaveMsg] = useState("");
   const [statusFilter, setStatusFilter] = useState("Open");
+  const [sosOpen, setSosOpen] = useState(false);
 
   useEffect(() => {
     const unsub = onAuthStateChanged(auth, (u) => {
